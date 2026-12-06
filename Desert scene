@@ -1,0 +1,24 @@
+import turtle
+canvas=turtle.Screen()
+canvas.bgcolor("#1FD2FF")
+pen=turtle.Turtle()
+pen.color("#E3E319")
+
+pen.up()
+pen.goto(90,90)
+pen.down()
+pen.begin_fill()
+for i in range (4):
+  pen.forward(50)
+  pen.left(90)
+pen.end_fill()
+pen.up()
+pen.goto(115,80)
+
+pen.down()
+pen.left(45)
+pen.begin_fill()
+for i in range (4):
+  pen.forward(50)
+  pen.left(90)
+pen.end_fill()
